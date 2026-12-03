@@ -90,9 +90,10 @@ The national NBAC file is large, so the app doesn't read it directly. It uses a 
 
 ```         
 assignmentB3-April-Radford/
-├── README.md
 └── lidar_dashboard/
     ├── app.R                              # the Shiny app
+    ├── README.md
+    ├── reflection.md                      # reflection on Gen AI use
     └── data/
         └── nbac_bc_since_2020.gpkg        # prepared fire data read by the app
 ```
