@@ -1,0 +1,11 @@
+name: lidar_dashboard
+title:
+username: aprilrad
+account: aprilrad
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18580196
+appGuid:
+bundleId: 12900900
+url: https://aprilrad.shinyapps.io/lidar_dashboard/
+version: 1
