@@ -2,7 +2,7 @@
 
 A Shiny app that finds airborne LiDAR data from [LidarBC](https://www2.gov.bc.ca/gov/content/data/geographic-data-services/lidarbc) covering British Columbia wildfires, so you can see which fires have LiDAR coverage and download the files without already knowing a fire's ID.
 
-Made by April Radford for STAT 545B, Assignment B3.
+Made by April Radford for STAT 545B, Assignment B3. The app can be accessed at: https://aprilrad.shinyapps.io/lidar_dashboard/ .
 
 ## What the app does
 
